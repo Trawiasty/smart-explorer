@@ -1,0 +1,48 @@
+{
+  "economy:0": {
+    "pl": "materialy/ekonomiczny/pl/scenariusz.pdf",
+    "en": "materialy/ekonomiczny/en/lesson_plan.pdf"
+  },
+  "economy:1": {
+    "pl": "materialy/ekonomiczny/pl/karta_dluga.pdf",
+    "en": "materialy/ekonomiczny/en/worksheet_long.pdf"
+  },
+  "economy:2": {
+    "pl": "materialy/ekonomiczny/pl/karta_krotka.pdf",
+    "en": "materialy/ekonomiczny/en/worksheet_short.pdf"
+  },
+  "economy:6": {
+    "pl": "materialy/ekonomiczny/pl/zalacznik_1.pdf",
+    "en": "materialy/ekonomiczny/en/appendix_1.pdf"
+  },
+  "engineering:6": {
+    "pl": "narzedzia/inzynieryjny/space_mission_designer.enc",
+    "en": "narzedzia/inzynieryjny/space_mission_designer.enc",
+    "el": "narzedzia/inzynieryjny/space_mission_designer.enc"
+  },
+  "navigation:5": {
+    "pl": "narzedzia/nawigacyjny/space_window_launch.enc",
+    "en": "narzedzia/nawigacyjny/space_window_launch.enc",
+    "el": "narzedzia/nawigacyjny/space_window_launch.enc"
+  },
+  "control:6": {
+    "pl": "narzedzia/kontrola_misji/mission_calculator.enc",
+    "en": "narzedzia/kontrola_misji/mission_calculator.enc",
+    "el": "narzedzia/kontrola_misji/mission_calculator.enc"
+  },
+  "tools:0": {
+    "pl": "narzedzia/inzynieryjny/space_mission_designer.enc",
+    "en": "narzedzia/inzynieryjny/space_mission_designer.enc",
+    "el": "narzedzia/inzynieryjny/space_mission_designer.enc"
+  },
+  "tools:1": {
+    "pl": "narzedzia/nawigacyjny/space_window_launch.enc",
+    "en": "narzedzia/nawigacyjny/space_window_launch.enc",
+    "el": "narzedzia/nawigacyjny/space_window_launch.enc"
+  },
+  "tools:2": {
+    "pl": "narzedzia/kontrola_misji/mission_calculator.enc",
+    "en": "narzedzia/kontrola_misji/mission_calculator.enc",
+    "el": "narzedzia/kontrola_misji/mission_calculator.enc"
+  }
+}
