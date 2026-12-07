@@ -83,5 +83,19 @@
     "pl": "narzedzia/nawigacyjny/space_window_launch_v1_4.enc",
     "en": "narzedzia/nawigacyjny/space_window_launch_v1_4.enc",
     "el": "narzedzia/nawigacyjny/space_window_launch_v1_4.enc"
-  }
+  },
+  "nowe_narzedzia_v11": [
+    {
+      "modul": "science",
+      "nazwa": "Spektrometr i wykres fazowy wody",
+      "zaszyfrowany_plik": "narzedzia/naukowy/spektrometr_woda.enc",
+      "wersje_interfejsu_narzedzia": "PL/EN (bez EL w dostarczonym pliku)"
+    },
+    {
+      "modul": "control",
+      "nazwa": "ZKM – Mission Control Simulator v1.9.2",
+      "zaszyfrowany_plik": "narzedzia/kontrola_misji/zkm_simulator_v1_9_2.enc",
+      "wersje_interfejsu_narzedzia": "PL/EN (bez EL w dostarczonym pliku)"
+    }
+  ]
 }
