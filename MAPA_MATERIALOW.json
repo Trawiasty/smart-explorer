@@ -44,5 +44,44 @@
     "pl": "narzedzia/kontrola_misji/mission_calculator.enc",
     "en": "narzedzia/kontrola_misji/mission_calculator.enc",
     "el": "narzedzia/kontrola_misji/mission_calculator.enc"
+  },
+  "control:0": {
+    "pl": "materialy/kontrola_misji/pl/scenariusz.pdf",
+    "en": "materialy/kontrola_misji/en/scenariusz.pdf"
+  },
+  "control:1": {
+    "pl": "materialy/kontrola_misji/pl/karta_dluga.pdf",
+    "en": "materialy/kontrola_misji/en/karta_dluga.pdf"
+  },
+  "control:2": {
+    "pl": "materialy/kontrola_misji/pl/karta_krotka.pdf",
+    "en": "materialy/kontrola_misji/en/karta_krotka.pdf"
+  },
+  "control:7": {
+    "pl": "materialy/kontrola_misji/pl/harmonogram.pdf",
+    "en": "materialy/kontrola_misji/en/harmonogram.pdf"
+  },
+  "intro:2": {
+    "pl": "materialy/przewodnik/pl/poradnik_calosc_v1_2.pdf"
+  },
+  "navigation:6": {
+    "pl": "narzedzia/nawigacyjny/inner_orbit_viewer.enc",
+    "en": "narzedzia/nawigacyjny/inner_orbit_viewer.enc",
+    "el": "narzedzia/nawigacyjny/inner_orbit_viewer.enc"
+  },
+  "navigation:7": {
+    "pl": "narzedzia/nawigacyjny/space_window_launch_v1_4.enc",
+    "en": "narzedzia/nawigacyjny/space_window_launch_v1_4.enc",
+    "el": "narzedzia/nawigacyjny/space_window_launch_v1_4.enc"
+  },
+  "tools:3": {
+    "pl": "narzedzia/nawigacyjny/inner_orbit_viewer.enc",
+    "en": "narzedzia/nawigacyjny/inner_orbit_viewer.enc",
+    "el": "narzedzia/nawigacyjny/inner_orbit_viewer.enc"
+  },
+  "tools:4": {
+    "pl": "narzedzia/nawigacyjny/space_window_launch_v1_4.enc",
+    "en": "narzedzia/nawigacyjny/space_window_launch_v1_4.enc",
+    "el": "narzedzia/nawigacyjny/space_window_launch_v1_4.enc"
   }
 }
