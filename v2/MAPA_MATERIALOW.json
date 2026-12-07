@@ -97,5 +97,12 @@
       "zaszyfrowany_plik": "narzedzia/kontrola_misji/zkm_simulator_v1_9_2.enc",
       "wersje_interfejsu_narzedzia": "PL/EN (bez EL w dostarczonym pliku)"
     }
-  ]
+  ],
+  "aktualizacja_v12": {
+    "narzedzie": "Spektrometr i wykres fazowy wody",
+    "modul": "Naukowy / Wszystkie narzędzia",
+    "plik": "narzedzia/naukowy/spektrometr_woda.enc",
+    "zrodlo": "smart_explorer_poprawiony.html",
+    "haslo": "bez zmian"
+  }
 }
